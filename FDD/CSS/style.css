@@ -1,0 +1,49 @@
+#Azul {
+    width: 100px;
+    height: 100px;
+    background-color: darkslategray;
+    margin-top: 40px;
+}
+
+#double {
+    width: 100px;
+    height: 100px;
+    background-color: darkkhaki;
+    margin-top: 40px;
+}
+
+#out {
+    width: 100px;
+    height: 100px;
+    background-color: darkred;
+    margin-top: 40px;
+}
+
+#down {
+    width: 100px;
+    height: 100px;
+    background-color: darkorange;
+    margin-top: 40px;
+}
+
+#up {
+    width: 100px;
+    height: 100px;
+    background-color: darkolivegreen;
+    margin-top: 40px;
+}
+
+#mover {
+    width: 100px;
+    height: 100px;
+    background-color: burlywood;
+    margin-top: 40px;
+}
+
+#direito {
+    width: 100px;
+    height: 100px;
+    background-color: tomato;
+    margin-top: 40px;
+}
+
